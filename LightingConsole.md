@@ -63,4 +63,4 @@ Es gibt drei Möglichkeiten mit Tasten zu interagieren:
 - **Halten** (HoldKey): Drückt die Taste
 - **Loslassen** (ReleaseKey): Lässt die Taste los
 ### PushChanges
-Sendet alle Intensitäten der als `dirty` markierten `SK` in der Liste `src` in das Register `dst`.
+Sendet alle Intensitäten der als `dirty` markierten `SK` in das Register `dst`.
