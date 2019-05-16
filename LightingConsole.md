@@ -1,6 +1,7 @@
 LightingConsole ist der Hauptteil von SKMNet#. Hier werden alle Informationen gespeichert, die die Anlage sendet.
 
 ## Constructor
+
 Eine Instanz wird mit `new LightingConsole(ip, settings)` erstellt.
 ### IP
 Die IP wird als `string` übergeben. Sie ist die Adresse der Anlage.
@@ -13,11 +14,15 @@ Grundsätzliche Einstellungen für die Verbindung.
 - **Bedienstelle**, gibt die Bedienstelle an, die bei allen Paketen gesendet wird.
 - **Logger**, setzt den Logger-Typen, der zZt. Debug-Informationen loggt. (kann `null` sein)
 
+
 ## Events
+
 ### Errored
 `LightingConsole.Errored` gibt Fehler innerhalb SKMNet# an den Client weiter. Der jeweilige Fehler befindet sich in der Exception.
 
+
 ## Fields
+
 ### Stromkreise
 Enthält alle `SK`, die an den Client gesendet wurden.
 ### ActiveSK
@@ -27,10 +32,14 @@ Enthält IFCB, SKG, BLK (Stimmungen), DYN und CUR_SEL Palettenlisten. Die Liste 
 ### MLCParameters
 Enthält die MLCParameter-Einstellungen für einen Parameter (z.B.: Red). Man erhält den Wert für einen bestimmten Parameter mit `MLCParameters.Find()`.
 
+
 ## Senden von Paketen
+
 Ein Paket wird mit `LightingConsole.Query(paket)` gesendet. Optional kann ein Callback gesetzt werden, welches die Antwort der Anlage den Fehlercode zurückgibt.
 
+
 ## Methoden
+
 **callback** ist wie bei dem Senden von Paletten, das meist einfach ein Packet gesendet wird.
 ### EditPal
 Erstellt, löscht und editiert eine Palette. 
